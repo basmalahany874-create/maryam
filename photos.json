@@ -1,0 +1,18 @@
+{
+  "title": "Memories of the Year",
+  "hint": "Swipe for the next month.",
+  "months": [
+    { "month": "January", "photos": [{ "url": "images/1.jpeg", "alt": "January" }] },
+    { "month": "February", "photos": [{ "url": "images/2.jpeg", "alt": "February" }] },
+    { "month": "March", "photos": [{ "url": "images/4.jpeg", "alt": "March" }] },
+    { "month": "April", "photos": [{ "url": "images/3.jpeg", "alt": "April" }] },
+    { "month": "May", "photos": [{ "url": "images/5.jpeg", "alt": "May" }] },
+    { "month": "June", "photos": [{ "url": "images/6.jpeg", "alt": "June" }] },
+    { "month": "July", "photos": [{ "url": "images/7.jpeg", "alt": "July" }] },
+    { "month": "August", "photos": [{ "url": "images/11.jpeg", "alt": "August" }] },
+    { "month": "September", "photos": [{ "url": "images/9.jpeg", "alt": "September" }] },
+    { "month": "October", "photos": [{ "url": "images/10.jpeg", "alt": "October" }] },
+    { "month": "November", "photos": [{ "url": "images/8.jpeg", "alt": "November" }] },
+    { "month": "December", "photos": [{ "url": "images/12.jpeg", "alt": "December" }] }
+  ]
+}
